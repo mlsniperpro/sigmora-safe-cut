@@ -24,3 +24,28 @@ You have access to **this repo only**. Everything you need is in `docs/`. Read i
 ## Commit style
 
 Conventional commits (`feat(scout): …`, `test(policy): …`). Small commits. End each commit message with the attribution line your harness gives you.
+
+## Land your work on main, then delete your branch
+
+The goal of every task is working code on `main`. A branch or an open pull
+request is not a result: nobody reviews pull requests here, and work left on a
+branch is never used.
+
+- **Merge it yourself, in the same session.** When the task is done and its
+  checks pass, merge `origin/main` into your work, run the checks again, and
+  push to `main`. If your session can only push to its own branch (cloud
+  sessions get `claude/...`), open a pull request and merge it yourself
+  straight away.
+- **Do not wait to be asked.** Never end a session with "ready to merge", and
+  never hold a finished branch until the owner says "merge". Passing checks are
+  the approval.
+- **Delete your branch once `main` has your commits**, on the remote, and close
+  any pull request you opened. A session ends with no branch of its own left
+  behind.
+- **Unfinished work still lands.** Merge the parts that are complete and safe,
+  and write what is left, and why, in a file on `main` (`BLOCKED.md` or your
+  lane report). Do not park it on a branch.
+- If `main` moved and your push is rejected, merge `origin/main` again and
+  retry. Never force-push `main`.
+- Before you finish, list the remote branches. Leave other sessions' branches
+  alone, and name in your final report any that look abandoned.
